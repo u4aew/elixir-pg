@@ -1,0 +1,20 @@
+# Скомпилированные файлы Elixir
+*.beam
+*.ez
+
+# Mix (менеджер пакетов, как npm)
+/_build/
+/deps/
+/doc/
+/.fetch
+.idea
+.claude
+# Переменные окружения (как в JS проектах)
+.env
+.env.*
+
+# Elixir Language Server
+/.elixir_ls/
+
+# OS
+.DS_Store
